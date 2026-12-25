@@ -59,7 +59,7 @@ Chéche has only been tested on Ubuntu 24.04 with GNOME runnning on X11. If you 
 
 ## Installation
 
-Ensure all required dependencies are isntalled before proceeding.
+Ensure all required dependencies are installed before proceeding.
 
 ### Clone the Repository
 
