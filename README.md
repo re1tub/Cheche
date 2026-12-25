@@ -95,7 +95,7 @@ Settings > Keyboard > View and Customize Shortcuts > Custom Shortcuts
 
 Create a custom shortcut, the following is recommened:
 
-![Configure Keyboard Shortcut](screenshot/shortcut-configuration.png)
+![Configure Keyboard Shortcut](screenshots/shortcut-configuration.png)
 
 *NOTE*: If you intend you use Alt + Space, you may need check and make sure that `alt` + `space` is not already assigned to a system shortcut(i.e. Gnome). If those keys are already assigned, disable or ressagin the existing binding so something else, I recommend `super` + `space`.
 
