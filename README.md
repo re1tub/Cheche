@@ -5,7 +5,7 @@ A keyboard based quick search application designed for Linux.
 
 ## Overview
 
-If you are looking for a quick search application inspired by MacOS, `Chéche` provides a minimal quick search that allows for you to find all applications with custom keyboard shortcuts.
+If you are looking for a quick search application inspired by macOS, `Chéche` provides a minimal quick search that allows for you to find all applications with custom keyboard shortcuts.
 
 ## Features
 
@@ -51,7 +51,7 @@ On Ubuntu and Debian-based distrubutions, install the required packes using:
 sudo apt install python3-gi gir1.2-gtk-3.0 wmctrl
 ```
 
-`JetBrainsMono Nerd Front` is recommended for the intended appearence but is not required.
+`JetBrainsMono Nerd Font` is recommended for the intended appearence but is not required.
 
 Disclaimer:
 
@@ -87,7 +87,7 @@ cheche
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-### Configure a keyboard shortcut
+### Configure keyboard shortcut
 
 In GNOME, navigate to:
 
@@ -95,11 +95,11 @@ Settings > Keyboard > View and Customize Shortcuts > Custom Shortcuts
 
 Create a custom shortcut, the following is recommened:
 
-##### Implement a screen shot here
+![Configure Keyboard Shortcut](screenshot/shortcut-configuration.png)
 
 *NOTE*: If you intend you use Alt + Space, you may need check and make sure that `alt` + `space` is not already assigned to a system shortcut(i.e. Gnome). If those keys are already assigned, disable or ressagin the existing binding so something else, I recommend `super` + `space`.
 
-## Unistall Chéche
+## Uninstall Chéche
 
 To remove Chéche, run:
 
@@ -119,7 +119,7 @@ Remove the associtated keyboard shortcuts from your enviorment settings.
 
 ## Customization
 
-For customization, users can modfiy the CSS inside of the `apple_theme()` function in `cheche.py`.
+For customization, users can modfiy the CSS inside of the `apply_theme()` function in `cheche.py`.
 
 **Change background**
 The default is 0.95, if you want to adjust the windows transperncy, you can change it.
@@ -134,9 +134,9 @@ To change the roundedness of the corners toy can adjust the current `12px` to a 
 The default font is JetBrainsMono Nerd Font, you can implement a different font.
 
 **Selection Color**
-The default color for selected applications is `#22c42`, you can change the selection color to any hex color code.
+The default color for selected applications is `#222c42`, you can change the selection color to any hex color code.
 
-**Window With**
+**Window Width**
 The default width is `550px`, you can change this as well to adjust the width of the launcher. 
 
 ## Roadmap
@@ -148,7 +148,7 @@ v1.0.0 -- Current Version
 - [x] Dynamic Window Sizing
 - [x] Customizable Apperance
 
-v1.1.0 -- Vim Inpirsed Navigation ( Currently in development)
+v1.1.0 -- Vim-Inspired Navigation ( Currently in development)
 - [ ] `j` and `k` navigation
 - [ ] `/` to focus search
 - [ ] `gg` and `G` navigation
