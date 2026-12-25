@@ -12,20 +12,28 @@ If you are looking for a quick search application inspired by MacOS, `Chéche` p
 ### Quick search
 
 To prompt the `Chéche` search use `alt` + `space`. This allows you to search for any application in your computer. 
+
+
 ![Quick Search](screenshots/quick-search.png)
 
 ### Keyboard Navigation
 
 Using quick search, you can Navigate between applications using the `Up Arrow` and `Down Arrow` keys. You can also use `Enter` open that application.
+
+
 ![Keyboard Navigation](screenshots/keyboard-navigation.png)
 
 ### Window Switching
 
 Somethig unqiue to `Chéche` is that you can see the windows that are currently running before you even begin to searching anything. This allows for quick navigation between windows that are already running without having to search and open.
+
+
 ![Window Switching](screenshots/window-switching.png)
 
 ### Adaptive Interface
 When no applications are running and no search result exsit, the launcher collapses into a standlone search bar.
+
+
 ![Adaptive Interface](screenshots/adaptive-interface.png)
 
 ## Dependencies 
